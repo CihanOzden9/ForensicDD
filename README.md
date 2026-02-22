@@ -26,28 +26,25 @@ pip install -r requirements.txt
 
 *(Not: Sanal ortam / virtual environment kullanmanız önerilir)*
 
-## 🛠 Kullanım
+## 🛠 Kullanım ve Dokümantasyon
 
 Uygulamayı başlatmak için proje dizininde şu komutu çalıştırın:
 ```bash
 python main.py
 ```
 
-### Bağlantı ve İmaj Alma Süreci
-1. **SSH Bağlantısı (Bağlantı Sekmesi):** Uygulama açıldığında hedef makinenin **IP Adresi**, **Kullanıcı Adı** ve **Şifresini** (veya SSH Anahtarını) yazıp "Bağlan" butonuna tıklayarak uzak sistemi doğruluğundan emin şekilde sisteme ekleyin.
-2. **Ayarlar ve İmaj (İmaj Alma Sekmesi):** 
-   - Araç "Diskleri Getir" ile karşıdaki fiziksel ve mantıksal aygıtları listeler.
-   - İmaj alınacak birimi (Örn: `/dev/sda` veya RAM imajı) ve çıktının nereye yazılacağını ("Çıktı Dizini") seçin.
-   - İsteğe bağlı olarak **Vaka Numarası** ve **İnceleyen Kişi** bilgilerini rapora yansıtılmak üzere doldurabilirsiniz.
-   - **İmaj Almayı Başlat** butonu ile süreci başlatın.
-3. **Doğrulama ve Rapor:** İşlem başarıyla bittiğinde, arka planda hash'ler otomatik karşılaştırılır ve size işlemin bütünlüğü bozulmadan tamamlandığını görebileceğiniz bir HTML Raporu oluşturulur. Açmak isteyip istemediğiniz sorulduğunda onay vererek raporunuzu inceleyebilirsiniz.
+Detaylı kullanım adımları, bağlantı ayarları, imaj alma (Disk/RAM) senaryoları ve hash doğrulama mantığı için lütfen kullanım kılavuzunu okuyun:
+
+📖 **[ForensicDD Kullanım Kılavuzu İçin Tıklayın](docs/Kullanim_Kilavuzu.md)**
 
 ## 📄 Dosya Yapısı
 
 *   `main.py`: Uygulamanın ana grafiksel (GUI) arayüzünü ve ana backend mantığını barındıran temel dosyadır.
 *   `translate.py`: Arayüzde yer alan metinleri daha önceden kolayca İngilizce-Türkçe arası geçiş amaçlı kullanılan çeviri (translation) aracı.
 *   `requirements.txt`: Python kütüphane bağımlılıkları.
-*   `.gitignore`: Gereksiz log, imaj ve önbellek dosyalarının git takibinden çıkarılması için konulmuş kural dosyası.
+*   `.gitignore`: Gereksiz log ve imaj dosyalarının git takibinden çıkarılması için konulmuş kural dosyası.
+*   `docs/`: Uygulama ile ilgili kullanım kılavuzlarını ve dokümantasyonu barındıran klasör.
+    *   `Kullanim_Kilavuzu.md`: Detaylı kullanım dokümantasyonu.
 
 ## ⚖️ Yasal Uyarı / Lisans
 
