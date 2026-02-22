@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.idea/
+.vscode/
+
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Forensic Output Files
+*.dd
+*.dd.gz
+*.img
+*.log
+*.html
+
+# OS generated files
+.DS_Store
+Thumbs.db
